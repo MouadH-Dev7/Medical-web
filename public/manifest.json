@@ -1,0 +1,17 @@
+{
+  "name": "Meridian Health Clinic",
+  "short_name": "Meridian Health",
+  "description": "Premium healthcare services with world-class doctors. Book your appointment today.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F8FAFC",
+  "theme_color": "#0EA5E9",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
