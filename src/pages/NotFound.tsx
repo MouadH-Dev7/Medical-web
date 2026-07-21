@@ -1,4 +1,4 @@
-import { useApp } from '@/context/AppContext';
+import { useApp } from '@/hooks/useApp';
 import { Button } from '@/components/ui/Button';
 import { ShieldOff, Home, Headphones } from 'lucide-react';
 import { motion } from 'framer-motion';

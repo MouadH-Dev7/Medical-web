@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { MessageCircle } from 'lucide-react';
-import { useApp } from '@/context/AppContext';
+import { useApp } from '@/hooks/useApp';
 
 export default function WhatsAppButton() {
   const { t } = useApp();

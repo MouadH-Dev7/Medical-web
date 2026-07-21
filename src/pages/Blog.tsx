@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { useApp } from '@/context/AppContext';
+import { useApp } from '@/hooks/useApp';
 import { blogPosts } from '@/data';
 import { Badge } from '@/components/ui/Badge';
 import { Search, ChevronRight, Home, Clock, User, FileText } from 'lucide-react';
@@ -24,7 +24,7 @@ const container = {
 
 const item = {
   hidden: { opacity: 0, y: 20 },
-  show: { opacity: 1, y: 0, transition: { type: 'spring', stiffness: 120 } },
+  show: { opacity: 1, y: 0, transition: { type: 'spring' as const, stiffness: 120 } },
 };
 
 export default function Blog() {

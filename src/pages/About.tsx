@@ -13,7 +13,7 @@ import { Button } from '@/components/ui/Button';
 import { Badge } from '@/components/ui/Badge';
 import { SectionHeader } from '@/components/ui/SectionHeader';
 import { doctors } from '@/data';
-import { useApp } from '@/context/AppContext';
+import { useApp } from '@/hooks/useApp';
 
 const fadeUp = {
   hidden: { opacity: 0, y: 30 },

@@ -19,7 +19,7 @@ import { Input, Textarea } from '@/components/ui/Input';
 import { Badge } from '@/components/ui/Badge';
 import { SectionHeader } from '@/components/ui/SectionHeader';
 import { departments, doctors } from '@/data';
-import { useApp } from '@/context/AppContext';
+import { useApp } from '@/hooks/useApp';
 import type { Appointment } from '@/types';
 
 type FormData = Appointment;

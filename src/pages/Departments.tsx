@@ -17,7 +17,7 @@ import { SectionHeader } from '@/components/ui/SectionHeader';
 import { Badge } from '@/components/ui/Badge';
 import { Button } from '@/components/ui/Button';
 import { departments, doctors } from '@/data';
-import { useApp } from '@/context/AppContext';
+import { useApp } from '@/hooks/useApp';
 
 const iconMap: Record<string, React.ReactNode> = {
   Heart: <Heart className="h-6 w-6" />,

@@ -1,4 +1,4 @@
-import { useApp } from '@/context/AppContext';
+import { useApp } from '@/hooks/useApp';
 import { testimonials } from '@/data';
 import { SectionHeader } from '@/components/ui/SectionHeader';
 import { Card } from '@/components/ui/Card';
@@ -13,7 +13,7 @@ const container = {
 
 const item = {
   hidden: { opacity: 0, y: 30 },
-  show: { opacity: 1, y: 0, transition: { type: 'spring', stiffness: 100 } },
+  show: { opacity: 1, y: 0, transition: { type: 'spring' as const, stiffness: 100 } },
 };
 
 const StarRating = ({ rating }: { rating: number }) => (

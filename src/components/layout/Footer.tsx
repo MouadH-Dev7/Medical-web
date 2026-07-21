@@ -9,7 +9,7 @@ import {
   ArrowRight,
 } from 'lucide-react';
 import { FacebookIcon, TwitterIcon, InstagramIcon, LinkedinIcon, YoutubeIcon } from '@/components/common/SocialIcons';
-import { useApp } from '@/context/AppContext';
+import { useApp } from '@/hooks/useApp';
 
 const quickLinks = [
   { en: 'About Us', ar: 'عنا', href: '/about' },

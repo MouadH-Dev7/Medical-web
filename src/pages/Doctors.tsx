@@ -17,7 +17,7 @@ import { Button } from '@/components/ui/Button';
 import { Badge } from '@/components/ui/Badge';
 import { Modal } from '@/components/ui/Modal';
 import { doctors, departments } from '@/data';
-import { useApp } from '@/context/AppContext';
+import { useApp } from '@/hooks/useApp';
 import type { Doctor } from '@/types';
 
 const fadeUp = {

@@ -33,7 +33,7 @@ import { Card } from '@/components/ui/Card';
 import { Badge } from '@/components/ui/Badge';
 import { SectionHeader } from '@/components/ui/SectionHeader';
 import { useCounter } from '@/hooks';
-import { useApp } from '@/context/AppContext';
+import { useApp } from '@/hooks/useApp';
 import { doctors, departments, testimonials, blogPosts, insurancePartners } from '@/data';
 
 const fadeUp = {
@@ -45,7 +45,7 @@ const stagger = {
   visible: { transition: { staggerChildren: 0.1 } },
 };
 
-const deptIconMap: Record<string, React.ComponentType<{ className?: string }>> = {
+const deptIconMap: Record<string, React.ComponentType<React.SVGProps<SVGSVGElement>>> = {
   Heart,
   Sparkles,
   Brain,

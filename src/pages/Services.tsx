@@ -20,7 +20,7 @@ import { Button } from '@/components/ui/Button';
 import { Badge } from '@/components/ui/Badge';
 import { SectionHeader } from '@/components/ui/SectionHeader';
 import { services, departments } from '@/data';
-import { useApp } from '@/context/AppContext';
+import { useApp } from '@/hooks/useApp';
 
 const serviceIconMap: Record<string, React.ComponentType<{ className?: string }>> = {
   Stethoscope,

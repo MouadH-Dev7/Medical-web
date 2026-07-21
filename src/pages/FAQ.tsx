@@ -5,7 +5,7 @@ import { ChevronRight, ChevronDown, Search, MessageCircle, HelpCircle } from 'lu
 import { SectionHeader } from '@/components/ui/SectionHeader';
 import { Button } from '@/components/ui/Button';
 import { faqs } from '@/data';
-import { useApp } from '@/context/AppContext';
+import { useApp } from '@/hooks/useApp';
 
 export default function FAQ() {
   const { t, isRtl } = useApp();
