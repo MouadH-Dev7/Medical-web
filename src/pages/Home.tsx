@@ -1,7 +1,6 @@
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import {
-  Phone,
   Stethoscope,
   HeartPulse,
   Sparkles,
@@ -154,14 +153,14 @@ export default function Home() {
                 initial={{ opacity: 0, y: 16 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: 0.8, duration: 0.5 }}
-                className="mt-10 flex items-center gap-3 rounded-2xl border border-red-100 bg-red-50/80 px-5 py-3 dark:border-red-900/30 dark:bg-red-950/30 backdrop-blur-sm"
+                className="mt-10 flex items-center gap-3 rounded-2xl border border-sky-100 bg-sky-50/80 px-5 py-3 dark:border-sky-900/30 dark:bg-sky-950/30 backdrop-blur-sm"
               >
-                <div className="flex h-10 w-10 items-center justify-center rounded-full bg-red-500 text-white shadow-lg shadow-red-500/20">
-                  <Phone className="h-4.5 w-4.5" />
+                <div className="flex h-10 w-10 items-center justify-center rounded-full bg-sky-500 text-white shadow-lg shadow-sky-500/20">
+                  <Stethoscope className="h-4.5 w-4.5" />
                 </div>
                 <div>
-                  <p className="text-[0.7rem] font-semibold uppercase tracking-wider text-red-500 dark:text-red-400">{t('Emergency Hotline', 'خط الطوارئ')}</p>
-                  <p className="text-lg font-bold text-red-700 dark:text-red-300">+1 (555) 911-0000</p>
+                  <p className="text-[0.7rem] font-semibold uppercase tracking-wider text-sky-500 dark:text-sky-400">{t('Available 24/7', 'متاح على مدار الساعة')}</p>
+                  <p className="text-lg font-bold text-sky-700 dark:text-sky-300">{t('Emergency Care', 'رعاية الطوارئ')}</p>
                 </div>
               </motion.div>
             </motion.div>
@@ -745,8 +744,8 @@ export default function Home() {
                     {t('Book Now', 'احجز الآن')}
                   </Button>
                 </Link>
-                <Button size="lg" variant="secondary" className="border-white text-white hover:bg-white/10" icon={<Phone className="h-5 w-5" />}>
-                  {t('Call Us', 'اتصل بنا')}
+                <Button size="lg" variant="secondary" className="border-white text-white hover:bg-white/10" icon={<CalendarCheck className="h-5 w-5" />}>
+                  {t('Contact Us', 'تواصل معنا')}
                 </Button>
               </motion.div>
             </div>

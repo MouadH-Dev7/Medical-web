@@ -5,7 +5,6 @@ import {
   ChevronRight,
   Check,
   Calendar,
-  Phone,
   Stethoscope,
   HeartPulse,
   Sparkles,
@@ -200,10 +199,11 @@ export default function Services() {
                     {t('Book Appointment', 'احجز موعد')}
                   </Button>
                 </Link>
-                <Button size="lg" variant="secondary" className="border-white text-white hover:bg-white/10">
-                  <Phone className="h-5 w-5" />
-                  {t('Call Us', 'اتصل بنا')}
-                </Button>
+                <Link to="/contact">
+                  <Button size="lg" variant="secondary" className="border-white text-white hover:bg-white/10">
+                    {t('Contact Us', 'تواصل معنا')}
+                  </Button>
+                </Link>
               </div>
             </div>
           </Card>

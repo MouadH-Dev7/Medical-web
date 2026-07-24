@@ -4,7 +4,6 @@ import { Cross } from 'lucide-react';
 import { useApp } from '@/hooks/useApp';
 import Navbar from './Navbar';
 import Footer from './Footer';
-import WhatsAppButton from './WhatsAppButton';
 import { ScrollToTop } from '@/components/ui/ScrollToTop';
 
 export default function Layout({ children }: { children: ReactNode }) {
@@ -86,8 +85,6 @@ export default function Layout({ children }: { children: ReactNode }) {
         <main className="flex-1">{children}</main>
         <Footer />
       </div>
-
-      <WhatsAppButton />
     </>
   );
 }

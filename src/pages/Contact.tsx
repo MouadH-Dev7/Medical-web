@@ -5,15 +5,11 @@ import { Button } from '@/components/ui/Button';
 import { Card } from '@/components/ui/Card';
 import {
   MapPin,
-  Phone,
-  Mail,
   Clock,
-  MessageCircle,
   Send,
   ChevronRight,
   Home,
 } from 'lucide-react';
-import { FacebookIcon, TwitterIcon, InstagramIcon, LinkedinIcon, YoutubeIcon } from '@/components/common/SocialIcons';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 
@@ -30,37 +26,11 @@ const contactCards = [
     color: 'from-sky-500 to-blue-600',
   },
   {
-    icon: Phone,
-    titleKey: ['Phone', 'الهاتف'],
-    lines: ['+1 (555) 123-4567', 'Emergency: 911'],
-    color: 'from-emerald-500 to-teal-600',
-  },
-  {
-    icon: Mail,
-    titleKey: ['Email', 'البريد الإلكتروني'],
-    lines: ['info@meridianhealth.com'],
-    color: 'from-violet-500 to-purple-600',
-  },
-  {
     icon: Clock,
     titleKey: ['Hours', 'الساعات'],
     lines: ['Mon-Fri: 8AM-6PM', 'Sat: 9AM-2PM', 'Sun: Emergency Only'],
     color: 'from-amber-500 to-orange-600',
   },
-  {
-    icon: MessageCircle,
-    titleKey: ['WhatsApp', 'واتساب'],
-    lines: ['+1 (555) 987-6543'],
-    color: 'from-green-500 to-emerald-600',
-  },
-];
-
-const socialLinks = [
-  { icon: FacebookIcon, href: '#', label: 'Facebook' },
-  { icon: TwitterIcon, href: '#', label: 'Twitter' },
-  { icon: InstagramIcon, href: '#', label: 'Instagram' },
-  { icon: LinkedinIcon, href: '#', label: 'LinkedIn' },
-  { icon: YoutubeIcon, href: '#', label: 'YouTube' },
 ];
 
 export default function Contact() {
@@ -156,7 +126,7 @@ export default function Contact() {
                     type="tel"
                     value={form.phone}
                     onChange={handleChange}
-                    placeholder="+1 (555) 000-0000"
+                    placeholder={t('Enter your phone number', 'أدخل رقم هاتفك')}
                     className="w-full rounded-xl border border-gray-200 bg-white px-4 py-2.5 text-gray-900 placeholder:text-gray-400 focus:border-sky-500 focus:outline-none focus:ring-2 focus:ring-sky-500/20 dark:border-gray-700 dark:bg-gray-900 dark:text-white"
                   />
                 </div>
@@ -240,19 +210,6 @@ export default function Contact() {
             </div>
           </Card>
         </motion.div>
-
-        <div className="mt-12 flex justify-center gap-4">
-          {socialLinks.map((social) => (
-            <a
-              key={social.label}
-              href={social.href}
-              aria-label={social.label}
-              className="flex h-11 w-11 items-center justify-center rounded-full border border-gray-200 bg-white text-gray-600 transition-all hover:border-sky-500 hover:bg-sky-50 hover:text-sky-600 dark:border-gray-700 dark:bg-gray-900 dark:text-gray-400 dark:hover:border-sky-500 dark:hover:bg-sky-950"
-            >
-              <social.icon className="h-5 w-5" />
-            </a>
-          ))}
-        </div>
       </div>
     </div>
   );

@@ -14,7 +14,7 @@ export const doctors: Doctor[] = [
     reviews: 287,
     bio: 'Dr. James Miller specializes in minimally invasive orthopedic surgery with a focus on sports medicine and joint replacement.',
     bioAr: 'د. جيمس ميلر متخصص في جراحة العظام طفيفة التوسع مع التركيز على الطب الرياضي واستبدال المفاصل.',
-    image: 'https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=400&h=400&fit=crop&crop=face',
+    image: '/images/doctor-1.jpg',
     available: true,
     education: ['MD - Stanford University', 'Residency - Hospital for Special Surgery'],
     certifications: ['Board Certified Orthopedic Surgeon', 'FAAOS'],
@@ -32,7 +32,7 @@ export const doctors: Doctor[] = [
     reviews: 198,
     bio: 'Dr. Ricardo Silva is a leading neurologist with expertise in treating complex neurological disorders and neurodegenerative diseases.',
     bioAr: 'د. ريكاردو سيلفا طبيب أعصاب رائد يتمتع بخبرة في علاج الاضطرابات العصبية المعقدة والأمراض العصبية التنكسية.',
-    image: 'https://images.unsplash.com/photo-1537368910025-700350fe46c7?w=400&h=400&fit=crop&crop=face',
+    image: '/images/doctor-2.jpg',
     available: false,
     education: ['MD - Johns Hopkins University', 'Fellowship - Massachusetts General Hospital'],
     certifications: ['Board Certified Neurologist', 'FAAN'],
@@ -50,7 +50,7 @@ export const doctors: Doctor[] = [
     reviews: 278,
     bio: 'Dr. Ahmed Khalil is an experienced general surgeon specializing in laparoscopic and minimally invasive surgical procedures.',
     bioAr: 'د. أحمد خليل جراح عام ذو خبرة متخصصة في الجراحات المنظارية وطفيفة التوسع.',
-    image: 'https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=400&h=400&fit=crop&crop=face',
+    image: '/images/doctor-3.jpg',
     available: true,
     education: ['MD - Cairo University', 'Fellowship - Royal College of Surgeons'],
     certifications: ['Board Certified Surgeon', 'FACS'],
@@ -217,7 +217,7 @@ export const testimonials: Testimonial[] = [
     content: 'Meridian Health Clinic transformed my healthcare experience. The doctors are incredibly knowledgeable and the facilities are world-class. I felt cared for from the moment I walked in.',
     contentAr: 'clinic Meridian Health غيّرت تجربتي الصحية. الأطباء على درجة عالية من المعرفة والمرافق عالمية المستوى. شعرت بالاهتمام من لحظة دخولي.',
     rating: 5,
-    image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop&crop=face',
+    image: '/images/team-1.jpg',
   },
   {
     id: '2',
@@ -228,7 +228,7 @@ export const testimonials: Testimonial[] = [
     content: 'The pediatric department makes every visit comfortable and stress-free. The clinic is beautifully designed and the staff are so welcoming.',
     contentAr: 'قسم طب الأطفال يجعل كل زيارة مريحة وخالية من التوتر. العيادة مصممة بشكل جميل والطاقم مرحب.',
     rating: 5,
-    image: 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&h=100&fit=crop&crop=face',
+    image: '/images/team-2.jpg',
   },
   {
     id: '3',
@@ -239,7 +239,7 @@ export const testimonials: Testimonial[] = [
     content: 'The cardiology department saved my life. The expertise and advanced technology at Meridian gave me a second chance. I cannot recommend them enough.',
     contentAr: 'قسم أمراض القلب أنقذ حياتي. الخبرة والتكنولوجيا المتقدمة في Meridian أعطتني فرصة ثانية. لا أستطيع التوصية بهم بما يكفي.',
     rating: 5,
-    image: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop&crop=face',
+    image: '/images/team-3.jpg',
   },
   {
     id: '4',
@@ -250,7 +250,7 @@ export const testimonials: Testimonial[] = [
     content: 'I\'ve been coming to Meridian for two years now. The dermatology treatments have completely transformed my skin. The attention to detail and care is unmatched.',
     contentAr: 'أنا أتردد على Meridian منذ سنتين. علاجات الأمراض الجلدية غيّرت بشرتي تماماً. الاهتمام بالتفاصيل والرعاية لا مثيل لها.',
     rating: 5,
-    image: 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=100&h=100&fit=crop&crop=face',
+    image: '/images/team-4.jpg',
   },
   {
     id: '5',
@@ -261,7 +261,7 @@ export const testimonials: Testimonial[] = [
     content: 'From the booking process to post-surgery care, everything at Meridian is seamless. Dr. Khalil performed my surgery with precision and care. Truly exceptional healthcare.',
     contentAr: 'من عملية الحجز إلى الرعاية بعد الجراحة، كل شيء في Meridian سلس. أجرى د. خليل جراحتي بدقة وعناية. رعاية صحية استثنائية حقاً.',
     rating: 5,
-    image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&h=100&fit=crop&crop=face',
+    image: '/images/team-5.jpg',
   },
   {
     id: '6',
@@ -272,7 +272,7 @@ export const testimonials: Testimonial[] = [
     content: 'The attention to patient experience at Meridian is remarkable. Beautiful facilities, short wait times, and doctors who truly listen. This is what healthcare should be.',
     contentAr: 'الاهتمام بتجربة المريض في Meridian ملحوظ. مرافق جميلة، أوقات انتظار قصيرة، وأطباء يستمعون فعلاً. هكذا يجب أن تكون الرعاية الصحية.',
     rating: 5,
-    image: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&h=100&fit=crop&crop=face',
+    image: '/images/team-6.jpg',
   },
 ];
 
@@ -289,7 +289,7 @@ export const blogPosts: BlogPost[] = [
     date: '2026-01-15',
     category: 'Cardiology',
     categoryAr: 'أمراض القلب',
-    image: 'https://images.unsplash.com/photo-1559757175-5700dde675bc?w=600&h=400&fit=crop',
+    image: '/images/blog-1.jpg',
     readTime: 8,
   },
   {
@@ -304,7 +304,7 @@ export const blogPosts: BlogPost[] = [
     date: '2026-01-10',
     category: 'Dermatology',
     categoryAr: 'الأمراض الجلدية',
-    image: 'https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=600&h=400&fit=crop',
+    image: '/images/blog-2.jpg',
     readTime: 5,
   },
   {
@@ -319,7 +319,7 @@ export const blogPosts: BlogPost[] = [
     date: '2026-01-05',
     category: 'Pediatrics',
     categoryAr: 'طب الأطفال',
-    image: 'https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?w=600&h=400&fit=crop',
+    image: '/images/blog-3.jpg',
     readTime: 6,
   },
   {
@@ -334,7 +334,7 @@ export const blogPosts: BlogPost[] = [
     date: '2024-12-28',
     category: 'Surgery',
     categoryAr: 'الجراحة',
-    image: 'https://images.unsplash.com/photo-1551190822-a9ce113ac100?w=600&h=400&fit=crop',
+    image: '/images/blog-4.jpg',
     readTime: 7,
   },
   {
@@ -349,7 +349,7 @@ export const blogPosts: BlogPost[] = [
     date: '2024-12-20',
     category: 'Orthopedics',
     categoryAr: 'جراحة العظام',
-    image: 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=600&h=400&fit=crop',
+    image: '/images/blog-5.jpg',
     readTime: 5,
   },
   {
@@ -364,7 +364,7 @@ export const blogPosts: BlogPost[] = [
     date: '2024-12-15',
     category: 'Neurology',
     categoryAr: 'الأمراض العصبية',
-    image: 'https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=600&h=400&fit=crop',
+    image: '/images/blog-6.jpg',
     readTime: 6,
   },
 ];
@@ -373,8 +373,8 @@ export const faqs: FAQ[] = [
   {
     question: 'How do I book an appointment?',
     questionAr: 'كيف أحجز موعد؟',
-    answer: 'You can book an appointment through our website by visiting the Appointment page, calling us at +1 (555) 123-4567, or using our WhatsApp booking service. We also accept walk-in patients during working hours.',
-    answerAr: 'يمكنك حجز موعد من خلال موقعنا بزيارة صفحة المواعيد، أو الاتصال بنا على +1 (555) 123-4567، أو استخدام خدمة الحجز عبر واتساب. نقبل أيضاً المرضى الحاصلين على موعد أثناء ساعات العمل.',
+    answer: 'You can book an appointment through our website by visiting the Appointment page. We also accept walk-in patients during working hours.',
+    answerAr: 'يمكنك حجز موعد من خلال موقعنا بزيارة صفحة المواعيد. نقبل أيضاً المرضى الحاصلين على موعد أثناء ساعات العمل.',
   },
   {
     question: 'What insurance plans do you accept?',
@@ -385,8 +385,8 @@ export const faqs: FAQ[] = [
   {
     question: 'Do you offer emergency services?',
     questionAr: 'هل تقدمون خدمات الطوارئ؟',
-    answer: 'Yes, we have a 24/7 emergency department staffed with experienced emergency physicians. For life-threatening emergencies, please call 911 or visit our emergency department immediately.',
-    answerAr: 'نعم، لدينا قسم طوارئ يعمل على مدار الساعة بقيادة أطباء طوارئ ذوي خبرة. لحالات الطوارئ المهددة للحياة، يرجى الاتصال بالرقم 911 أو قسم الطوارئ فوراً.',
+    answer: 'Yes, we have a 24/7 emergency department staffed with experienced emergency physicians. For life-threatening emergencies, please visit our emergency department immediately.',
+    answerAr: 'نعم، لدينا قسم طوارئ يعمل على مدار الساعة بقيادة أطباء طوارئ ذوي خبرة. لحالات الطوارئ المهددة للحياة، يرجى قسم الطوارئ فوراً.',
   },
   {
     question: 'How can I access my medical records?',
@@ -403,8 +403,8 @@ export const faqs: FAQ[] = [
   {
     question: 'Do you provide telemedicine appointments?',
     questionAr: 'هل تقدمون مواعيد الطب عن بُعد؟',
-    answer: 'Yes, we offer virtual appointments for appropriate consultations. You can book a telemedicine visit through our website or app. A stable internet connection and a device with a camera are required.',
-    answerAr: 'نعم، نقدم المواعيد الافتراضية للاستشارات المناسبة. يمكنك حجز زيارة طب عن بُعد من خلال موقعنا أو التطبيق. يتطلب اتصال بالإنترنت مستقر وجهاز بكاميرا.',
+    answer: 'Yes, we offer virtual appointments for appropriate consultations. You can book a telemedicine visit through our website. A stable internet connection and a device with a camera are required.',
+    answerAr: 'نعم، نقدم المواعيد الافتراضية للاستشارات المناسبة. يمكنك حجز زيارة طب عن بُعد من خلال موقعنا. يتطلب اتصال بالإنترنت مستقر وجهاز بكاميرا.',
   },
   {
     question: 'Is parking available at the clinic?',

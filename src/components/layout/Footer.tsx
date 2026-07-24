@@ -2,13 +2,10 @@ import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import {
   Cross,
-  Mail,
-  Phone,
   MapPin,
   Clock,
   ArrowRight,
 } from 'lucide-react';
-import { FacebookIcon, TwitterIcon, InstagramIcon, LinkedinIcon, YoutubeIcon } from '@/components/common/SocialIcons';
 import { useApp } from '@/hooks/useApp';
 
 const quickLinks = [
@@ -27,14 +24,6 @@ const services = [
   { en: 'Eye Care', ar: 'العناية بالعيون', href: '/services' },
   { en: 'Orthopedics', ar: 'جراحة العظام', href: '/services' },
   { en: 'Pediatrics', ar: 'طب الأطفال', href: '/services' },
-];
-
-const socialLinks = [
-  { icon: FacebookIcon, href: '#', label: 'Facebook' },
-  { icon: TwitterIcon, href: '#', label: 'Twitter' },
-  { icon: InstagramIcon, href: '#', label: 'Instagram' },
-  { icon: LinkedinIcon, href: '#', label: 'Linkedin' },
-  { icon: YoutubeIcon, href: '#', label: 'Youtube' },
 ];
 
 export default function Footer() {
@@ -69,20 +58,6 @@ export default function Footer() {
                 'نقدم خدمات رعاية صحية استثنائية برحمة وابتكار. صحتك هي أولويتنا.',
               )}
             </p>
-            <div className="flex items-center gap-2.5">
-              {socialLinks.map((social) => (
-                <motion.a
-                  key={social.label}
-                  href={social.href}
-                  whileHover={{ scale: 1.1, y: -2 }}
-                  whileTap={{ scale: 0.95 }}
-                  className="w-9 h-9 rounded-lg bg-white/[0.04] hover:bg-primary/15 flex items-center justify-center text-gray-400 hover:text-primary transition-all duration-300"
-                  aria-label={social.label}
-                >
-                  <social.icon className="w-4 h-4" />
-                </motion.a>
-              ))}
-            </div>
           </div>
 
           <div>
@@ -151,24 +126,6 @@ export default function Footer() {
                   )}
                 </span>
               </li>
-              <li className="flex items-center gap-3">
-                <Phone className="w-4 h-4 text-primary shrink-0" />
-                <a
-                  href="tel:+1234567890"
-                  className="text-sm text-gray-400/80 hover:text-primary transition-colors duration-300"
-                >
-                  +1 (234) 567-890
-                </a>
-              </li>
-              <li className="flex items-center gap-3">
-                <Mail className="w-4 h-4 text-primary shrink-0" />
-                <a
-                  href="mailto:info@meridianhealth.com"
-                  className="text-sm text-gray-400/80 hover:text-primary transition-colors duration-300"
-                >
-                  info@meridianhealth.com
-                </a>
-              </li>
               <li className="flex items-start gap-3">
                 <Clock className="w-4 h-4 text-primary mt-0.5 shrink-0" />
                 <div className="text-sm text-gray-400/80">
@@ -178,38 +135,6 @@ export default function Footer() {
                 </div>
               </li>
             </ul>
-          </div>
-        </div>
-
-        {/* Newsletter */}
-        <div className="mt-12 pt-8 border-t border-white/[0.06]">
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 items-start">
-            <div>
-              <h4 className="text-white text-sm font-semibold mb-3">
-                {t('Subscribe to Our Newsletter', 'اشترك في نشرتنا البريدية')}
-              </h4>
-              <form
-                onSubmit={(e) => e.preventDefault()}
-                className="flex items-center gap-2"
-              >
-                <div className="relative flex-1">
-                  <Mail className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-gray-500" />
-                  <input
-                    type="email"
-                    placeholder={t('Enter your email', 'أدخل بريدك الإلكتروني')}
-                    className="w-full pl-10 pr-4 py-2.5 rounded-xl bg-white/[0.04] border border-white/[0.06] text-sm text-white placeholder-gray-500 focus:outline-none focus:border-primary/40 focus:ring-1 focus:ring-primary/20 transition-all duration-300"
-                  />
-                </div>
-                <motion.button
-                  whileHover={{ scale: 1.02 }}
-                  whileTap={{ scale: 0.98 }}
-                  type="submit"
-                  className="px-5 py-2.5 rounded-xl bg-gradient-premium text-white text-sm font-semibold shadow-premium hover:shadow-glow-primary transition-all duration-300 shrink-0"
-                >
-                  {t('Subscribe', 'اشتراك')}
-                </motion.button>
-              </form>
-            </div>
           </div>
         </div>
 
